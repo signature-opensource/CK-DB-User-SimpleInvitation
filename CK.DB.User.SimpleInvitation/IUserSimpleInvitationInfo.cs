@@ -6,7 +6,7 @@ namespace CK.DB.User.SimpleInvitation;
 /// <summary>
 /// Base model of an invitation.
 /// </summary>
-public interface IUserSimpleInvitationInfo : IPoco
+public partial interface IUserSimpleInvitationInfo : IPoco
 {
     /// <summary>
     /// Gets the invitation identifier.
